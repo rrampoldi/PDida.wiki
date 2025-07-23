@@ -1,3 +1,5 @@
+![](https://private-user-images.githubusercontent.com/79995018/469899539-f1352de1-9fdf-4312-8702-0e8e831b1dc1.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTMyOTE0MjcsIm5iZiI6MTc1MzI5MTEyNywicGF0aCI6Ii83OTk5NTAxOC80Njk4OTk1MzktZjEzNTJkZTEtOWZkZi00MzEyLTg3MDItMGU4ZTgzMWIxZGMxLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA3MjMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNzIzVDE3MTg0N1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdkOTA2ZWViNTQ0NGYyODllZGIwMzE1ODQ3OTExZTU2MTBhNTI1NTlmODI4NGM1Y2U4MjdkNGE1OTI0YTNjYWMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.cAKmvR0hpijPwHXLWSvcxvZiVuoScOZTsqoAuuist30)
+
 ### **Welcome to the Pdida Library: Tools for Algorithmic Composition and Generative Music**
 
 The **Pdida** library is a **selected collection of custom objects and abstractions for Pure Data (Pd)**. Its primary goal is to expand Pure Data's capabilities in electronic music, audio synthesis, and, in particular, **generative applications**.
