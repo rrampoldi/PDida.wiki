@@ -1,6 +1,6 @@
-![Pdida logo](https://private-user-images.githubusercontent.com/79995018/469899539-f1352de1-9fdf-4312-8702-0e8e831b1dc1.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NTU2MDkxNTgsIm5iZiI6MTc1NTYwODg1OCwicGF0aCI6Ii83OTk5NTAxOC80Njk4OTk1MzktZjEzNTJkZTEtOWZkZi00MzEyLTg3MDItMGU4ZTgzMWIxZGMxLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA4MTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwODE5VDEzMDczOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWQ2YWEyMTI5MDA4MWJkNjc3MTBmNjJmOTliYTRiYjUwMzlkYzdmZTdiYmE5N2Y1OTRlZTJiOTU3YjU1MzFlMGUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.Xk6yQ2jLiBkqdtsgSrcXmfek2AV-qaIq28FPH4bHQeg)
 
-### **Welcome to the Pdida Library: Tools for Algorithmic Composition and Generative Music**
+
+# **Welcome to the Pdida Library: Tools for Algorithmic Composition and Generative Music**
 
 The **Pdida** library is a **selected collection of custom objects and abstractions for Pure Data (Pd)**. Its primary goal is to expand Pure Data's capabilities in electronic music, audio synthesis, and, in particular, **generative applications**.
 
@@ -18,7 +18,7 @@ To maximize intuitiveness and compositional relevance, Pdida objects follow prec
 
 These conventions make object names **self-explanatory**, facilitating the understanding of their function and output type, allowing the composer to focus on **creating their unique sounds**.
 
-#### **Object Organization and Functionality**
+## **Object Organization and Functionality**
 
 The Pdida library offers a wide range of tools, organized thematically to support the algorithmic compositional process:
 
@@ -28,7 +28,7 @@ The Pdida library offers a wide range of tools, organized thematically to suppor
 *   **Timbre and Sound Design**: This section includes advanced tools for synthesis and sound manipulation. Some examples are `rr_pulsa+` (for impulses), `rr_fm~` (FM synthesis), `rr_K+~` (plucked string simulation, based on Karplus-Strong), `rr_echo~` (echoes and delays), `rr_shifter` (pitch/tempo shifting), `rr_synthbrass`, and `rr_timbra~`.
 *   **Output and Recording**: Essential objects for sending the sonic result to the DSP engine for listening and recording. These include `rr_OUTdac~` (for the main audio output, similar to Pd's native `dac~` object) and `rr_record~` (for recording performances to audio files, similar to `writesf~`).
 
-#### **Installation and Usage**
+## **Installation and Usage**
 
 To use the Pdida library:
 
@@ -38,7 +38,7 @@ To use the Pdida library:
 
 Each `rr_` object is accompanied by a **dedicated help patch** (e.g., `help_7markov.pd`, `help_K+.pd`) that illustrates its main functionalities and provides concrete examples of its use. These help patches are structured consistently, including essential controls such as the **DSP engine toggle**, **waveform visualization**, **volume sliders**, and **recording functionality**. This consistency guides the user through an intuitive and repeatable workflow in algorithmic composition.
 
-#### **Contributions and License**
+## **Contributions and License**
 
 The Pdida library is an open-source project and welcomes contributions from the community. To report bugs, suggest new features, or propose improvements, please open an "Issue" on GitHub. Contributions via "Pull Request" are welcome, in full alignment with Pure Data's open-source philosophy.
 
